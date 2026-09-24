@@ -1,0 +1,35 @@
+{
+  "acceleration": 8.0,
+  "n_keep": 30,
+  "cs_solver": "langevin",
+  "ours": {
+    "psnr_mean": 35.05241247228695,
+    "psnr_std": 2.419955047671447,
+    "ssim_mean": 0.9455810524523258,
+    "ssim_std": 0.018266747437848726,
+    "n": 64
+  },
+  "ours_full": {
+    "psnr_mean": 35.051069280259185,
+    "psnr_std": 2.41914618816628,
+    "ssim_mean": 0.9455375885590911,
+    "ssim_std": 0.018279281230628663,
+    "n": 64
+  },
+  "zero_filled": {
+    "psnr_mean": 26.13329490744799,
+    "psnr_std": 1.8626202729050685,
+    "ssim_mean": 0.7449841946363449,
+    "ssim_std": 0.037235729896114934,
+    "n": 64
+  },
+  "zero_filled_full": {
+    "psnr_mean": 26.105207237619865,
+    "psnr_std": 1.8624604774668319,
+    "ssim_mean": 0.7310742791742086,
+    "ssim_std": 0.04108134067434906,
+    "n": 64
+  },
+  "ckpt": "checkpoints/brats_pt.pth",
+  "device": "cuda"
+}

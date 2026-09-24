@@ -1,0 +1,20 @@
+name: Verify historical evidence
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python: ['3.9', '3.12']
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+      - run: python -m unittest discover -s tests -v
+      - run: python evidence.py verify
+      - run: python release.py
+      - run: python evidence.py build --output build
+      - run: diff -u artifacts/report.md build/report.md && diff -u artifacts/results.csv build/results.csv && diff -u artifacts/verification.json build/verification.json

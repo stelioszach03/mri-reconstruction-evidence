@@ -1,0 +1,41 @@
+{
+  "purpose": "Audit identifiers only; source files are excluded. These hashes are not proven execution-time hashes.",
+  "files": [
+    {
+      "path": "configs/ve/brats_ncsnpp.py",
+      "sha256": "87dfcdefc3fbd03e76baf651e033d4b89beacc4fd6251ee415ec8d6a3d5825d4"
+    },
+    {
+      "path": "configs/ve/brats_projection.py",
+      "sha256": "705763df197083cc4d4a12e835fd7ee7a52872459130ed5844785cf4df940867"
+    },
+    {
+      "path": "configs/ve/brats_baseline.py",
+      "sha256": "355c1f6aa4300c547b3553d94954104cf4fd49b15883d93251cf8f68c6e7db0d"
+    },
+    {
+      "path": "configs/ve/brats_langevin.py",
+      "sha256": "c0840184de560231f1e51fe7b8db5846dacc172af2ace697d79124933227684e"
+    },
+    {
+      "path": "configs/ve/brats_langevin_projection.py",
+      "sha256": "7e49c7762aa90a2e0e91c7c176d7f5fff84aea30b7d98ad64328530ddf50e4bd"
+    },
+    {
+      "path": "scoreinv/metrics.py",
+      "sha256": "7906746fdd3b41126de0867d2789a20b07916d78c0008539ad2eb18c9163502d"
+    },
+    {
+      "path": "scoreinv/eval.py",
+      "sha256": "73ef0bfcc081e6ba53cd9500cd2bbba527f59713eeea889f78a3c22ac7502ecd"
+    },
+    {
+      "path": "scripts/convert_jax_checkpoint.py",
+      "sha256": "2e7b08bdd8a498c16d3e31a71ae0aae25797797e04b083d52e42b13cc54857bb"
+    },
+    {
+      "path": "REPRODUCTION.md",
+      "sha256": "5c4e6d2c29f36eb42bea08b8ac87dc98395e639c3e0b774e7a56ddd5f8cbe78d"
+    }
+  ]
+}

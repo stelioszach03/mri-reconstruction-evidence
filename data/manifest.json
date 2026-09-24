@@ -1,0 +1,111 @@
+{
+  "schema_version": 1,
+  "audit_date_utc": "2026-09-24",
+  "source_repository_commit": "e7cf6331ee6d75241b33c2a7266cfa9b5353022e",
+  "source_worktree_clean": false,
+  "execution_commit_verified": false,
+  "runs": [
+    {
+      "id": "ald_projection_8x",
+      "group": "ablation_64",
+      "path": "data/metrics/ald_projection_8x.json",
+      "source_relative_path": "outputs/runpod/ald_projection_8x/metrics.json",
+      "sha256": "a49811ddeee65cd1be9e343e95a0a277fae3eef1ac772211abfe6f1124c50b6c",
+      "transformation": "none; byte-identical aggregate JSON",
+      "sample_ids_available": false,
+      "paired_across_runs_verified": false
+    },
+    {
+      "id": "baseline_8x",
+      "group": "ablation_64",
+      "path": "data/metrics/baseline_8x.json",
+      "source_relative_path": "outputs/runpod/baseline_8x/metrics.json",
+      "sha256": "1cd0f81dfeef857f31a85a2c94b9f7a128cca82c01ea068e84fc46d88fb027ef",
+      "transformation": "none; byte-identical aggregate JSON",
+      "sample_ids_available": false,
+      "paired_across_runs_verified": false
+    },
+    {
+      "id": "go_nogo",
+      "group": "pilot_8",
+      "path": "data/metrics/go_nogo.json",
+      "source_relative_path": "outputs/runpod/go_nogo/metrics.json",
+      "sha256": "0150ce0fb2b489fb77a82b7170bc571b415409b2d29b76de1b72441f4b8ece5a",
+      "transformation": "none; byte-identical aggregate JSON",
+      "sample_ids_available": false,
+      "paired_across_runs_verified": false
+    },
+    {
+      "id": "langevin_8x",
+      "group": "ablation_64",
+      "path": "data/metrics/langevin_8x.json",
+      "source_relative_path": "outputs/runpod/langevin_8x/metrics.json",
+      "sha256": "0935b21533f376037e2809f0e0e87ca1d58a831c77727ca6d6c5f1ca8a5f29a4",
+      "transformation": "none; byte-identical aggregate JSON",
+      "sample_ids_available": false,
+      "paired_across_runs_verified": false
+    },
+    {
+      "id": "probe",
+      "group": "pilot_64",
+      "path": "data/metrics/probe.json",
+      "source_relative_path": "outputs/runpod/probe/metrics.json",
+      "sha256": "e88bef22bcfae69c8af0aad3e141f06cedff820095ce1308fd9b8ebc46c49762",
+      "transformation": "none; byte-identical aggregate JSON",
+      "sample_ids_available": false,
+      "paired_across_runs_verified": false
+    },
+    {
+      "id": "proj_24x",
+      "group": "projection_256",
+      "path": "data/metrics/proj_24x.json",
+      "source_relative_path": "outputs/runpod/proj_24x/metrics.json",
+      "sha256": "b407c54f8c0cd3872e5252edbaed09ab96f5d606a5332e11f526fb8149f348a6",
+      "transformation": "none; byte-identical aggregate JSON",
+      "sample_ids_available": false,
+      "paired_across_runs_verified": false
+    },
+    {
+      "id": "proj_4x",
+      "group": "projection_256",
+      "path": "data/metrics/proj_4x.json",
+      "source_relative_path": "outputs/runpod/proj_4x/metrics.json",
+      "sha256": "55dbb54a36350c0384ce679a9ed641093f4864552cb8d06b347fe65ba6d9f06f",
+      "transformation": "none; byte-identical aggregate JSON",
+      "sample_ids_available": false,
+      "paired_across_runs_verified": false
+    },
+    {
+      "id": "proj_8x",
+      "group": "projection_256",
+      "path": "data/metrics/proj_8x.json",
+      "source_relative_path": "outputs/runpod/proj_8x/metrics.json",
+      "sha256": "f3f871a5ffe82431507d2d6a1261a6f59d6f1ed43f9fa880de860b24468da632",
+      "transformation": "none; byte-identical aggregate JSON",
+      "sample_ids_available": false,
+      "paired_across_runs_verified": false
+    }
+  ],
+  "missing_historical_fields": [
+    "gpu_model",
+    "run_timestamp",
+    "seed",
+    "dataset_sha256",
+    "checkpoint_sha256",
+    "dependency_lock",
+    "per_slice_metrics",
+    "patient_ids",
+    "run_config_snapshot",
+    "ssim_backend"
+  ],
+  "thesis": {
+    "title": "Score-Based Generative Models for Undersampled MRI Reconstruction: Faithful Reproduction, Uncertainty Quantification, and Domain-Shift Analysis",
+    "author": "Stylianos-Georgios E. Zacharioudakis",
+    "document_date": "September 2026",
+    "institution": "National and Kapodistrian University of Athens",
+    "url": "https://stelioszach.com/documents/zacharioudakis-bsc-thesis-2026.pdf",
+    "public_file_sha256": "9380c85b47ee53d6b7fae74d44365f23bd7089197a74f42f98fb90ce3c09d6b5",
+    "included": false,
+    "later_studies_included_in_results": false
+  }
+}

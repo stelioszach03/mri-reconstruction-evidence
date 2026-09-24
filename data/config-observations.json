@@ -1,0 +1,36 @@
+{
+  "status": "Recovered-source observations only; not verified historical per-run settings",
+  "image_size": 240,
+  "num_channels": 1,
+  "sde": "VE",
+  "sigma_min": 0.01,
+  "sigma_max": 128.0,
+  "model_name": "ncsnpp",
+  "modes": {
+    "projection": {
+      "snr": 0.577,
+      "coeff": 0.982,
+      "num_scales": 1000,
+      "n_steps_each": 1
+    },
+    "baseline": {
+      "snr": 0.608,
+      "projection_sigma_rate": 1.231,
+      "num_scales": 1000,
+      "n_steps_each": 1
+    },
+    "langevin": {
+      "snr": 0.212,
+      "projection_sigma_rate": 0.713,
+      "num_scales": 700,
+      "n_steps_each": 3
+    },
+    "langevin_projection": {
+      "snr": 0.386,
+      "coeff": 1.0,
+      "num_scales": 700,
+      "n_steps_each": 3
+    }
+  },
+  "source_hash_manifest": "recovered-source-hashes.json"
+}

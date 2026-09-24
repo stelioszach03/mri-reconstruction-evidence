@@ -1,0 +1,17 @@
+{
+  "csv_rows": 16,
+  "format_version": 1,
+  "manifest_sha256": "c393f4b4ea48cdf5a052de6a28a4aaa964156d24118ca9581f8a1fcd1a1eb008",
+  "new_model_runs": 0,
+  "result_hashes": {
+    "ald_projection_8x": "a49811ddeee65cd1be9e343e95a0a277fae3eef1ac772211abfe6f1124c50b6c",
+    "baseline_8x": "1cd0f81dfeef857f31a85a2c94b9f7a128cca82c01ea068e84fc46d88fb027ef",
+    "go_nogo": "0150ce0fb2b489fb77a82b7170bc571b415409b2d29b76de1b72441f4b8ece5a",
+    "langevin_8x": "0935b21533f376037e2809f0e0e87ca1d58a831c77727ca6d6c5f1ca8a5f29a4",
+    "probe": "e88bef22bcfae69c8af0aad3e141f06cedff820095ce1308fd9b8ebc46c49762",
+    "proj_24x": "b407c54f8c0cd3872e5252edbaed09ab96f5d606a5332e11f526fb8149f348a6",
+    "proj_4x": "55dbb54a36350c0384ce679a9ed641093f4864552cb8d06b347fe65ba6d9f06f",
+    "proj_8x": "f3f871a5ffe82431507d2d6a1261a6f59d6f1ed43f9fa880de860b24468da632"
+  },
+  "verified_result_files": 8
+}
