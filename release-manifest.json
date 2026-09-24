@@ -1,6 +1,6 @@
 {
   "package": "mri-reconstruction-evidence",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "candidate_date_utc": "2026-09-24",
   "excluded": [
     "original solver source",
@@ -13,8 +13,8 @@
   "files": [
     {
       "path": ".github/workflows/evidence.yml",
-      "sha256": "405f787d3bfa64b296c80b189e6f895430a8719795b9b38e0af3eb06940c1559",
-      "bytes": 682
+      "sha256": "d341be2f049cf3bb01d9f0be12b4a343fa1a8156a5c78f46ca9640b6222af82f",
+      "bytes": 852
     },
     {
       "path": ".gitignore",
@@ -28,8 +28,8 @@
     },
     {
       "path": "README.md",
-      "sha256": "d901826438975e6a86245fd3fd1b4d8683a04a2f67ac3ee101dfc6dfeefba8ab",
-      "bytes": 3823
+      "sha256": "1fccb41e7fff351f3ece3486a13dfce0963e5f67494fe7415ee9f4c1ada7221b",
+      "bytes": 4734
     },
     {
       "path": "artifacts/historical-results.png",
@@ -50,6 +50,11 @@
       "path": "artifacts/results.csv",
       "sha256": "c5a90e495c574cf52a4b53ba78a9f300ecb5cd2891db2e1d0d8c92016af59729",
       "bytes": 4165
+    },
+    {
+      "path": "artifacts/synthetic-diagnostics.json",
+      "sha256": "6261de9dd40eabd749250a3e96bac300fe78605857090d9bc2a64f882b21de07",
+      "bytes": 947
     },
     {
       "path": "artifacts/verification.json",
@@ -122,14 +127,24 @@
       "bytes": 2561
     },
     {
+      "path": "docs/ENSEMBLE_DIAGNOSTICS.md",
+      "sha256": "96a4e31084e7c9a14d2ccf0e81351fa33b6359fbb369a61d52c61541a2533809",
+      "bytes": 3734
+    },
+    {
       "path": "docs/PROVENANCE.md",
       "sha256": "52b9c96d2a89f81ed2eac0ece1e66877bbe6c35a35fe6ade8b89fee9cf0c8643",
       "bytes": 6140
     },
     {
       "path": "docs/RELEASE_REVIEW.md",
-      "sha256": "c42c2c8c33510e7e5fa9f9f019f9205e39cffb997dfaacbdac3ac39fdbe7cfb5",
-      "bytes": 2609
+      "sha256": "00b4f135364ccd6f1311541a1a15c327b6c60b7f3e61088a96e22f543b1a88dd",
+      "bytes": 2912
+    },
+    {
+      "path": "ensemble_diagnostics.py",
+      "sha256": "436789d68ed9e03fa3c391e1904c72163bc94ece796626bae3a82bfa646052ea",
+      "bytes": 10034
     },
     {
       "path": "evidence.py",
@@ -147,9 +162,19 @@
       "bytes": 1754
     },
     {
+      "path": "requirements-diagnostics.txt",
+      "sha256": "78a22870cc9f9ae143e40a9effbccc82660dab390b7d3e86f0a0d7a11af0e93e",
+      "bytes": 17
+    },
+    {
       "path": "requirements-plot.txt",
       "sha256": "e6f1be5a68980eb59385f9e8adc7d3ef1a778b29501b5d2016eecaea5a85eced",
       "bytes": 276
+    },
+    {
+      "path": "tests/test_ensemble_diagnostics.py",
+      "sha256": "e405eedfe4b4e3d4d9b5e8684e93c87583971127f6810deb791ef1ae4cab47c0",
+      "bytes": 4328
     },
     {
       "path": "tests/test_evidence.py",

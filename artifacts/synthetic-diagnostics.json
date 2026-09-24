@@ -1,0 +1,39 @@
+{
+  "filter_applied": false,
+  "filtered_mean_errors": [
+    {
+      "evaluated_pixels": 64,
+      "exact_match": false,
+      "mae": 0.25,
+      "mse": 0.0625,
+      "psnr_db": 12.041199826559248
+    }
+  ],
+  "interpretation": "Low spread does not imply low error. Residual filtering is a heuristic; correlation is not calibration, posterior validity or clinical usefulness.",
+  "mean_spread_per_image": [
+    0.0
+  ],
+  "numpy_version": "2.4.4",
+  "retained_draws_per_image": [
+    4
+  ],
+  "schema": "mri-ensemble-diagnostics-v1",
+  "scope": "Diagnostics of supplied arrays; no sampler or new historical MRI evaluation",
+  "spread_error_association": [
+    {
+      "pearson": null,
+      "pixels": 64,
+      "spearman": null
+    }
+  ],
+  "synthetic_demo": true,
+  "unfiltered_mean_errors": [
+    {
+      "evaluated_pixels": 64,
+      "exact_match": false,
+      "mae": 0.25,
+      "mse": 0.0625,
+      "psnr_db": 12.041199826559248
+    }
+  ]
+}

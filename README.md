@@ -1,6 +1,6 @@
 # MRI Reconstruction — Evidence Package
 
-An inspectable companion to **Stelios Zacharioudakis's BSc work on score-based MRI reconstruction**: eight historical aggregate result files, checksums, a reproducible CPU analysis tool, plots, and an explicit source-license audit.
+An inspectable companion to **Stelios Zacharioudakis's BSc work on score-based MRI reconstruction**: eight historical aggregate result files, checksums, reproducible CPU analysis and ensemble-diagnostic tools, plots, and an explicit source-license audit.
 
 This package reproduces **tables and plots from recorded aggregates**. It does not rerun the MRI solver. The original solver port, medical images and pretrained weights are excluded while upstream redistribution boundaries remain unresolved.
 
@@ -25,6 +25,18 @@ python3 -m venv .venv
 .venv/bin/pip install -r requirements-plot.txt
 .venv/bin/python plot_results.py --output build
 ```
+
+## Inspect your own reconstruction ensemble
+
+The optional, independently implemented NumPy tool accepts real-valued reconstruction draws and a reference image. It measures ensemble spread, residual-filtered mean error and tie-aware spread/error association. It does **not** reconstruct an image or run the original learned prior.
+
+```bash
+python3 -m pip install -r requirements-diagnostics.txt
+python3 ensemble_diagnostics.py --synthetic-demo --output build/synthetic-diagnostics.json
+python3 ensemble_diagnostics.py --input your-arrays.npz --output build/your-diagnostics.json
+```
+
+The deliberately biased synthetic example demonstrates **zero spread with nonzero error**; it is not an MRI experiment. See [array formats, definitions and limitations](docs/ENSEMBLE_DIAGNOSTICS.md). Existing output files are not overwritten. The original eight historical metric files remain unchanged.
 
 ## What the records establish
 
