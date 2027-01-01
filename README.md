@@ -6,6 +6,12 @@ This package reproduces **tables and plots from recorded aggregates**. It does n
 
 ![Recorded MRI results, with sample groups separated](artifacts/historical-results.png)
 
+## Interactive companion
+
+[Explore the comparison](https://stelioszach.com/lab/mri/) · [Reproduce the analysis](https://github.com/stelioszach03/stelioszach-portfolio/tree/main/research/lab/papers)
+
+Explore how a change to an omitted Fourier coefficient affects reconstruction error while leaving every measurement unchanged. The separate thesis view transcribes six aggregate rows. The example uses synthetic arrays and never reruns a patient scan.
+
 ## Run locally
 
 Python 3.9+; no API key, GPU, network call or third-party package is required for verification and tabulation.
